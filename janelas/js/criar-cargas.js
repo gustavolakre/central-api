@@ -176,7 +176,8 @@ const PRAZOS = [
     "35",
     "40",
     "45",
-    "Antecipado"
+    "Antecipado",
+    "À vista"
 
 ];
 
