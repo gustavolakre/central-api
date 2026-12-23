@@ -201,9 +201,7 @@ const DIAS = [
 const SEMANAS=[];
 
 
-const ano =
-new Date()
-.getFullYear();
+const ano = 2027;
 
 
 
@@ -219,7 +217,7 @@ for(let i=1;i<=53;i++){
 
 
 
-/** Monta etiqueta Pipefy: `2026/29,02-Segunda` */
+/** Monta etiqueta Pipefy: `2027/29,02-Segunda` */
 function montarEtiqueta(semana, dia){
 
     const s = String(semana || "").trim();
